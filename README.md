@@ -37,7 +37,7 @@
 
 
 ## 🔧 Skills & Tools  
-- **Languages:** Python, SQL, C  
+- **Languages:** Python, SQL, C, Java
 - **Tools:** VS Code, Git, GitHub  
 - **Areas of Interest:** AI, Machine Learning, Data Science, Image Processing  
 
