@@ -1,4 +1,10 @@
-# 👋 Hi, I'm Amudieshwar A G
+<p align="center">
+  <img
+    src="Dark%20purple%20Modern%20Animated%20Opening%20Channel%20Name%20Youtube%20Intro%20Video.gif"
+    width="100%"
+    alt="Amudieshwar A G - Animated Introduction"
+  />
+</p>
 
 ### AI & Data Science Engineer | AI/ML Developer | Full-Stack Developer
 
