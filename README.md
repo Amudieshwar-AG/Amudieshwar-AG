@@ -224,6 +224,11 @@ Higher Secondary Education – **92%**
 </p>
 
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Amudieshwar-AG&theme=tokyonight&hide_border=true" />
+</p>
+
+---
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, AI enthusiasts, researchers, and innovators.
@@ -242,13 +247,6 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 
 📧 **Email:** amudieshwar22@gmail.com
   
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Amudieshwar-AG&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 
 ---
