@@ -20,25 +20,6 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 - 🏆 Robochipx Hackathon – First Place, AI Track.
 - 🤝 Open to collaborating on innovative AI/ML and software development projects.
 
-## 🤝 Contact
-
-I'm always interested in connecting with developers, AI enthusiasts, researchers, and innovators.
-
-<p align="center">
-  <a href="https://github.com/Amudieshwar-AG">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/amudieshwar-a-g/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://amudieshwar-ten.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
-📧 **Email:** amudieshwar22@gmail.com
-  
-
 ---
 
 ## 🛠️ Technical Skills
@@ -241,6 +222,27 @@ Higher Secondary Education – **92%**
   <img src="https://github-readme-stats.vercel.app/api?username=Amudieshwar-AG&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amudieshwar-AG&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 </p>
+
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, researchers, and innovators.
+
+<p align="center">
+  <a href="https://github.com/Amudieshwar-AG">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/amudieshwar-a-g/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://amudieshwar-ten.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+📧 **Email:** amudieshwar22@gmail.com
+  
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Amudieshwar-AG&theme=tokyonight&hide_border=true" />
