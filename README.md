@@ -20,6 +20,25 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 - 🏆 Robochipx Hackathon – First Place, AI Track.
 - 🤝 Open to collaborating on innovative AI/ML and software development projects.
 
+## 🤝 Contact
+
+I'm always interested in connecting with developers, AI enthusiasts, researchers, and innovators.
+
+<p align="center">
+  <a href="https://github.com/Amudieshwar-AG">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/amudieshwar-a-g/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://amudieshwar-ten.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+📧 **Email:** amudieshwar22@gmail.com
+  
+
 ---
 
 ## 🛠️ Technical Skills
@@ -229,23 +248,6 @@ Higher Secondary Education – **92%**
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI enthusiasts, researchers, and innovators.
-
-<p align="center">
-  <a href="https://github.com/Amudieshwar-AG">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/amudieshwar-a-g/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://amudieshwar-ten.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
-📧 **Email:** amudieshwar22@gmail.com
 
 ---
 
