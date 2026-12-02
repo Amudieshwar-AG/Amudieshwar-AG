@@ -29,7 +29,7 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
@@ -59,6 +59,7 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 ## 🚀 Featured Projects
 
 ### 1. DeviceGuardian AI
+
 **Predictive Maintenance & Hardware Degradation Detection**
 
 `Python` `FastAPI` `XGBoost` `SHAP` `Flutter` `Kotlin`
@@ -69,15 +70,18 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 - Developed synthetic telemetry using a NASA-informed methodology.
 
 <p align="left">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/Amudieshwar-AG/DeviceGuardian-AI">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge" />
   </a>
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <a href="https://device-guardian-ai.vercel.app/">
+    <img src="https://img.shields.io/badge/VISIT_PROJECT-00C853?style=for-the-badge" />
   </a>
 </p>
 
 ---
 
 ### 2. LexGuard AI
+
 **AI-Powered Legal Document Analysis & Risk Detection**
 
 `FastAPI` `React` `TypeScript` `Gemini API` `FAISS` `RAG`
@@ -89,16 +93,17 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 
 <p align="left">
   <a href="https://github.com/Amudieshwar-AG/lexguard-ai">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge" />
   </a>
   <a href="https://lexguard-ai-phi.vercel.app/login">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VISIT_PROJECT-00C853?style=for-the-badge" />
   </a>
 </p>
 
 ---
 
 ### 3. ExpenseIQ
+
 **Smart Expense Tracking & Financial Analytics**
 
 `Flutter` `Dart` `Supabase` `PostgreSQL`
@@ -110,16 +115,17 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 
 <p align="left">
   <a href="https://github.com/Amudieshwar-AG/ExpenseIQ">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge" />
   </a>
   <a href="https://expenseiq-cc09e.web.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00C853?style=for-the-badge&logo=firebase&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VISIT_PROJECT-00C853?style=for-the-badge" />
   </a>
 </p>
 
 ---
 
 ### 4. HireConnect
+
 **Bilingual Recruitment Platform**
 
 `React` `TypeScript` `Firebase` `Tailwind CSS` `PWA`
@@ -130,16 +136,17 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 
 <p align="left">
   <a href="https://github.com/nanbargal28/Hire-connect-">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge" />
   </a>
   <a href="https://hireconnect-iota.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VISIT_PROJECT-00C853?style=for-the-badge" />
   </a>
 </p>
 
 ---
 
 ### 5. AI Stroke Detection
+
 **Deep Learning-Based Brain CT Image Classification**
 
 `PyTorch` `EfficientNet-B0` `Grad-CAM` `FastAPI` `React`
@@ -151,9 +158,9 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 
 <p align="left">
   <a href="https://github.com/Amudieshwar-AG/radar-project">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge" />
   </a>
-  <img src="https://img.shields.io/badge/Live_Demo-Coming_Soon-808080?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LIVE_DEMO-COMING_SOON-808080?style=for-the-badge" />
 </p>
 
 ---
@@ -222,13 +229,13 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 
 <p align="center">
   <a href="https://github.com/Amudieshwar-AG">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/amudieshwar-a-g/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://amudieshwar-ten.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
