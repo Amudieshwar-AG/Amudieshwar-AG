@@ -69,10 +69,8 @@ Currently exploring intelligent systems, RAG pipelines, predictive analytics, an
 - Developed synthetic telemetry using a NASA-informed methodology.
 
 <p align="left">
-  <a href="https://github.com/Amudieshwar-AG/DeviceGuardian-AI">
     <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://device-guardian-ai.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
