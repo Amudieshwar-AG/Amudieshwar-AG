@@ -219,12 +219,6 @@ Higher Secondary Education – **92%**
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Amudieshwar-AG&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amudieshwar-AG&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
-</p>
-
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Amudieshwar-AG&theme=tokyonight&hide_border=true" />
 </p>
 
